@@ -42,3 +42,7 @@ Thumbs.db
 # Database
 postgres_data/
 *.db
+# runtime publish/validation state markers (never commit)
+.version_for_pre_push
+.compile-hash
+__pycache__/
